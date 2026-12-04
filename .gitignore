@@ -1,0 +1,15 @@
+# Ignore environment files
+.env
+*.env
+.env.*
+
+# Never commit secrets or personal and research data
+.env
+.env.*
+*.json
+*.jsonl
+*.npy
+*.bak
+__pycache__/
+*.pyc
+.idea/
